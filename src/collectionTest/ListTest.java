@@ -21,6 +21,19 @@ public class ListTest {
 
         names.add(1,"Jessica");
 
+        //Ordenar la llista
+        names.sort(null);
+        names.forEach(System.out::println);
+
+        System.out.println();
+
+        //Ordenar
+        System.out.println();
+        Collections.sort(number);
+
+
+
+
         System.out.println(names);
         System.out.println(names.size());
         System.out.println(names.get(1));
